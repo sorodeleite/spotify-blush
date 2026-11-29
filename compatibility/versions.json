@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "projectVersion": "0.1.0",
+  "policy": {
+    "unknownBuilds": "unsupported",
+    "requireManualVerification": true,
+    "allowAutomaticPatchingOfUnknownBuilds": false
+  },
+  "supportedBuilds": []
+}
