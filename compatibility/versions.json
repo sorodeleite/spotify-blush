@@ -6,5 +6,13 @@
     "requireManualVerification": true,
     "allowAutomaticPatchingOfUnknownBuilds": false
   },
-  "supportedBuilds": []
+  "upstreamReference": {
+    "project": "spicetify/morphe-patches",
+    "patchBundleVersion": "1.3.0",
+    "spotifyVersion": "9.2.4.2644",
+    "versionCode": 148916300,
+    "abi": "ARM64",
+    "status": "upstream-declared-target-not-tested-by-spotify-blush"
+  },
+  "spotifyBlushVerifiedBuilds": []
 }
