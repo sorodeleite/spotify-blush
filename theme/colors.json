@@ -1,0 +1,17 @@
+{
+  "name": "Spotify Blush",
+  "id": "spotify-blush",
+  "version": "0.1.0",
+  "description": "A clean white, soft-gray and blush-pink theme palette.",
+  "colors": {
+    "background": "#FFFFFF",
+    "surface": "#F3F3F3",
+    "surfaceElevated": "#FAFAFA",
+    "accent": "#E99ABD",
+    "accentSoft": "#F8E1EC",
+    "textPrimary": "#171717",
+    "textSecondary": "#777777",
+    "divider": "#EAEAEA",
+    "icon": "#292929"
+  }
+}
